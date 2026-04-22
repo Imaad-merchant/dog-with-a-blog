@@ -3,11 +3,11 @@
 @tailwind utilities;
 
 :root {
-  --bg: #f8f4ec;
+  --bg: #ffffff;
   --ink: #1a1713;
   --muted: #6b6258;
-  --accent: #b5532a;
-  --rule: #d9cfbf;
+  --accent: #91B500;
+  --rule: #ececec;
 }
 
 html,

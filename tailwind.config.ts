@@ -13,9 +13,9 @@ const config: Config = {
       },
       colors: {
         ink: "#1a1713",
-        cream: "#f8f4ec",
-        rust: "#b5532a",
-        sage: "#6b7a5a",
+        cream: "#ffffff",
+        rust: "#91B500",
+        sage: "#91B500",
       },
       typography: {
         DEFAULT: {

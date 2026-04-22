@@ -6,7 +6,7 @@ export default function SiteFooter() {
       <div className="mx-auto max-w-5xl px-6 py-10 flex flex-col md:flex-row justify-between gap-6 font-ui text-sm text-[var(--muted)]">
         <div>
           <div className="font-display text-lg text-[var(--ink)]">dog with a blog</div>
-          <div>Owned, written, and published by Isha.</div>
+          <div>Owned, written, and published by Isha Merchant.</div>
         </div>
         <div className="flex gap-6">
           <Link href="/articles">Articles</Link>

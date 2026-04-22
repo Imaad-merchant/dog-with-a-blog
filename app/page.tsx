@@ -18,7 +18,7 @@ export default function HomePage() {
           Essays, articles, and half-finished thoughts — on my own platform.
         </h1>
         <p className="mt-6 max-w-2xl text-lg text-[var(--muted)]">
-          A personal, subscription-supported blog from Isha. Independent from any feed,
+          A personal, subscription-supported blog from Isha Merchant. Independent from any feed,
           owned end-to-end, and a little harder to stumble into than my Instagram.
         </p>
         <div className="mt-6 flex gap-4 font-ui text-sm">

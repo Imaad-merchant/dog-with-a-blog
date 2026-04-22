@@ -4,9 +4,9 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "dog with a blog — Isha",
+  title: "dog with a blog — Isha Merchant",
   description:
-    "A personal, subscription-supported blog. Essays, articles, portfolio, and writings — owned and published by Isha.",
+    "A personal, subscription-supported blog. Essays, articles, portfolio, and writings — owned and published by Isha Merchant.",
 };
 
 export default function RootLayout({
